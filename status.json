@@ -4,7 +4,7 @@
     "message": "Purchases section is under maintenance. Back soon!"
   },
   "history": {
-    "disabled": false,
+    "disabled": true,
     "message": "Receipts history is under maintenance. Back soon!"
   },
   "profit": {
