@@ -14,9 +14,8 @@
   "settings": {
     "disabled": false,
     "message": "Settings section is under maintenance. Back soon!"
-  }
-},
-"notice": {
+  },
+  "notice": {
     "id": "welcome-v122",
     "title": "Receipt Maker v1.2.2 Live!",
     "body": "Remote notifications and maintenance controls are now active.",
