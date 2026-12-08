@@ -16,9 +16,9 @@
     "message": "Settings section is under maintenance. Back soon!"
   },
   "notice": {
-    "id": "jutt",
+    "id": "jutt1",
     "title": "New Feature Dropping Friday!",
-    "body": " A new feature is arriving this Friday night! Be sure to update your app so you don’t miss out. — SULEMAN & LABS, CEO"",
+    "body": "A new feature is arriving this Friday night! Be sure to update your app so you don’t miss out. — SULEMAN & LABS, CEO",
       "image": "https://github.com/SULEMAN505/receiptmaker-releases/blob/main/icon.png"
   }
 }
