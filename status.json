@@ -1,18 +1,18 @@
 {
   "purchases": {
-    "disabled": true,
+    "disabled": false,
     "message": "Purchases section is under maintenance. Back soon!"
   },
   "history": {
-    "disabled": true,
+    "disabled": false,
     "message": "Receipts history is under maintenance. Back soon!"
   },
   "profit": {
-    "disabled": true,
+    "disabled": false,
     "message": "Profit report is under maintenance. Back soon!"
   },
   "settings": {
-    "disabled": true,
+    "disabled": false,
     "message": "Settings section is under maintenance. Back soon!"
   },
     "ledger": {
@@ -21,9 +21,9 @@
   },
 
   "notice": {
-    "id": "abc1",
-    "title": " Feature Update in Progress",
-    "body": "All sections of the application are temporarily disabled while we prepare a new update. Please check for updates or restart the app shortly to resume normal use.",
+    "id": "abc2",
+    "title": " UPDATE READY ! ✅",
+    "body": "A new update is ready. Please install it as soon as you receive the update notification to restore access to the application."
       "image": "https://github.com/SULEMAN505/receiptmaker-releases/blob/main/icon.png"
   }
 }
