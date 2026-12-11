@@ -15,6 +15,11 @@
     "disabled": true,
     "message": "Settings section is under maintenance. Back soon!"
   },
+    "ledger": {
+    "disabled": false,
+    "message": "Customer Ledger is under maintenance. Back soon!"
+  },
+
   "notice": {
     "id": "abc1",
     "title": " Feature Update in Progress",
