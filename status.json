@@ -20,11 +20,11 @@
     "message": "Customer Ledger is under maintenance. Back soon!"
   },
   "home": {
-    "disabled": true,
+    "disabled": false,
     "message": "Sorry for the inconvenience. We’re working on it and will have it fixed soon!"
   },
   "new": {
-    "disabled": true,
+    "disabled": false,
     "message": "Sorry for the inconvenience. We’re working on it and will have it fixed soon!"
   },
   "notice": {
