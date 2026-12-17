@@ -19,11 +19,11 @@
     "disabled": false,
     "message": "Customer Ledger is under maintenance. Back soon!"
   },
-  "Home": {
+  "home": {
     "disabled": true,
     "message": "Sorry for the inconvenience. We’re working on it and will have it fixed soon!"
   },
-  "New receipt": {
+  "new": {
     "disabled": true,
     "message": "Sorry for the inconvenience. We’re working on it and will have it fixed soon!"
   },
