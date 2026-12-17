@@ -15,15 +15,22 @@
     "disabled": false,
     "message": "Settings section is under maintenance. Back soon!"
   },
-    "ledger": {
+  "ledger": {
     "disabled": false,
     "message": "Customer Ledger is under maintenance. Back soon!"
   },
-
+  "button1": {
+    "disabled": false,
+    "message": "This section is under maintenance. Back soon!"
+  },
+  "button2": {
+    "disabled": false,
+    "message": "This section is under maintenance. Back soon!"
+  },
   "notice": {
     "id": "abc2",
-    "title": " UPDATE READY ! ✅",
-    "body": "A new update is ready. Please install it as soon as you receive the update notification to restore access to the application."
-      "image": "https://github.com/SULEMAN505/receiptmaker-releases/blob/main/icon.png"
+    "title": "GREET FROM CEO OF SULEMAN & LABS ! ❤️",
+    "body": "Thank you for using our application! We truly appreciate your trust and support as we continue building better tools for you.",
+    "image": "https://github.com/SULEMAN505/receiptmaker-releases/blob/main/icon.png"
   }
 }
